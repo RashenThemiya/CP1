@@ -1,0 +1,188 @@
+/* src/Pages/Services/Services.css */
+
+/* Main Page Container */
+.services-page-container {
+  padding: 40px 20px;
+  background-color: #fff;
+  max-width: 1400px; /* Increased to allow room for hanging icons */
+  margin: 0 auto;
+  font-family: 'Poppins', sans-serif;
+  /* Changed from hidden to visible so icons aren't clipped */
+  overflow: visible; 
+}
+
+/* Header Styles */
+.main-header {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto 40px auto; /* Reduced from 60px */
+}
+
+.main-header h2 {
+  font-size: 2.5rem;
+  font-weight: 400;
+  margin-bottom: 15px;
+  color: #111827;
+  line-height: 1.1;
+}
+
+.main-header p {
+  font-size: 1rem;
+  color: #4b5563;
+  line-height: 1.6;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+.highlight {
+  color: #ff6b00;
+  font-weight: 600;
+}
+
+/* Category Group */
+.category-group {
+  margin-bottom: 60px; /* Reduced from 80px */
+}
+
+.category-title {
+  text-align: center;
+  font-size: 1.75rem;
+  color: #242424;
+  margin-bottom: 40px; /* Reduced from 50px */
+  font-weight: 600;
+  padding: 0 10px;
+}
+
+/* Grid Layout */
+.services-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 50px; /* Reduced gap between cards */
+  padding: 0 20px;
+}
+
+/* --- SERVICE CARD STYLES --- */
+.service-card {
+  background-color: #f3f4f6;
+  padding: 60px 30px 30px 30px; 
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  position: relative;
+  /* Crucial: must be visible for icons to hang outside */
+  overflow: visible; 
+  transition: all 0.3s ease;
+  margin-top: 30px;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+  background-color: #ededed;
+}
+
+/* --- ICON CONTAINER --- */
+.icon-container {
+  background-color: #ff6b00;
+  width: 80px;  
+  height: 80px; 
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+  border: 6px solid #fff;
+  box-shadow: 0 4px 15px rgba(255, 107, 0, 0.4);
+  
+  /* Mobile: Top Hanging */
+  position: absolute;
+  top: -40px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 10;
+}
+
+.service-icon {
+  color: #fff;
+  font-size: 2rem;
+}
+
+/* --- Card Text --- */
+.card-content {
+  flex: 1;
+  text-align: center;
+}
+
+.card-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: #222;
+}
+
+.card-desc {
+  font-size: 0.95rem;
+  color: #666;
+  line-height: 1.5;
+}
+
+/* --- DESKTOP STYLES (min-width: 1024px) --- */
+@media (min-width: 1024px) {
+  .services-page-container {
+    padding: 60px 40px;
+  }
+
+  .main-header h2 {
+    font-size: 3.5rem;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr 1fr;
+    /* Spacing between columns reduced for a tighter look */
+    column-gap: 100px; 
+    row-gap: 40px;
+    /* Added padding to the grid so negative margins don't hit the screen edge */
+    padding: 0 80px; 
+  }
+
+  .service-card {
+    flex-direction: row;
+    padding: 40px 35px;
+    margin-top: 0;
+    min-height: 160px;
+  }
+
+  .card-content {
+    text-align: left;
+  }
+
+  .icon-container {
+    position: relative; /* Switch from absolute to relative for side-hang */
+    top: auto;
+    left: auto;
+    transform: none;
+    width: 90px;
+    height: 90px;
+  }
+
+  /* Left Side Hanging Logic */
+  .service-card .icon-container {
+    margin-left: -80px; /* Pulls icon out to the left */
+    margin-right: 20px;
+  }
+
+  /* Right Side Hanging Logic */
+  .card-right {
+    flex-direction: row-reverse;
+  }
+
+  .card-right .icon-container {
+    margin-left: 0;
+    margin-right: -80px; /* Pulls icon out to the right */
+  }
+
+  .card-right .card-content {
+    text-align: right;
+  }
+}

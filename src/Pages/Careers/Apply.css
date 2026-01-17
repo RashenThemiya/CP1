@@ -1,0 +1,260 @@
+/* Container Spacing - Matched to ContactSection */
+.apply-page-container {
+  padding-top: 140px; /* Matched Contact Page */
+  padding-bottom: 80px;
+  width: 100%;
+  min-height: 100vh;
+  background-color: #fff;
+  display: flex;
+  justify-content: center;
+  font-family: 'Poppins', sans-serif;
+}
+
+.apply-section {
+  max-width: 1000px; /* Matched Contact Page Width */
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 24px;
+  color: #111;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Titles */
+.apply-title {
+  text-align: center;
+  font-size: 3.5rem; /* Matched Contact Page */
+  font-weight: 700;
+  margin-bottom: 16px;
+  line-height: 1.1;
+  color: #111827;
+}
+
+.apply-title span {
+  color: #F66700;
+}
+
+.apply-subtitle {
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto 50px; 
+  font-size: 1.125rem;
+  color: #4b5563;
+  line-height: 1.6;
+}
+
+/* Position Tag */
+.position-tag-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 50px;
+}
+
+.position-label {
+  font-weight: 600;
+  font-size: 1rem;
+  color: #111;
+}
+
+.position-value {
+  padding: 6px 16px;
+  border: 1px solid #F66700;
+  color: #F66700;
+  background-color: rgba(246, 103, 0, 0.05);
+  border-radius: 6px;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+/* Form Styles */
+.apply-form {
+  display: flex;
+  flex-direction: column;
+  gap: 40px; /* Matched Contact Page gap */
+}
+
+.apply-row {
+  display: flex;
+  gap: 40px; /* Matched Contact Page gap */
+  width: 100%;
+}
+
+.apply-row.single-col {
+  width: 100%;
+}
+
+/* Input Styling - Exact match to ContactSection */
+.apply-input {
+  flex: 1;
+  width: 100%;
+  border: none;
+  border-bottom: 1px solid #e5e7eb;
+  padding: 12px 0;
+  font-size: 1rem;
+  outline: none;
+  font-weight: 400;
+  color: #1f2937;
+  transition: border-bottom-color 0.3s ease;
+  background: transparent;
+  border-radius: 0;
+}
+
+.apply-input::placeholder {
+  color: #9ca3af;
+}
+
+.apply-input:focus {
+  border-bottom-color: #F66700;
+}
+
+/* Custom File Trigger (Cover Letter) */
+.file-input-trigger {
+  width: 100%;
+  border-bottom: 1px solid #e5e7eb;
+  padding: 12px 0;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: border-bottom-color 0.3s ease;
+}
+
+.file-input-trigger:hover {
+  border-bottom-color: #F66700;
+}
+
+.file-placeholder {
+  font-size: 1rem;
+  color: #9ca3af;
+  font-weight: 400;
+}
+
+.file-selected {
+  font-size: 1rem;
+  color: #1f2937;
+  font-weight: 400;
+}
+
+/* Upload Section (CV) */
+.upload-section {
+  margin-top: 10px;
+}
+
+.upload-label {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 5px;
+  color: #333;
+}
+
+.upload-hint {
+  font-size: 0.875rem;
+  color: #888;
+  margin-bottom: 20px;
+}
+
+.upload-box {
+  border: 1px dashed #cfcfcf; 
+  border-radius: 6px;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s;
+  background-color: #fff;
+}
+
+.upload-box:hover,
+.upload-box.drag-active {
+  border-color: #F66700;
+  background-color: rgba(246, 103, 0, 0.02);
+}
+
+.file-name {
+  font-size: 1rem;
+  font-weight: 500;
+  margin-bottom: 5px;
+  color: #111;
+}
+
+.file-types {
+  font-size: 0.875rem;
+  color: #888;
+  margin-bottom: 20px;
+}
+
+.browse-btn {
+  padding: 8px 24px;
+  border: 1px solid #cfcfcf;
+  border-radius: 4px;
+  background: white;
+  color: #555;
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.upload-box:hover .browse-btn {
+  border-color: #F66700;
+  color: #F66700;
+}
+
+/* Submit Button */
+.submit-btn {
+  margin-top: 20px;
+  background-color: #F66700;
+  color: #fff;
+  border: none;
+  padding: 16px 32px;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: 100%;
+}
+
+.submit-btn:hover {
+  background-color: #e55a00;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(246, 103, 0, 0.2);
+}
+
+/* --- MOBILE RESPONSIVENESS --- */
+@media (max-width: 768px) {
+  .apply-page-container { 
+    padding-top: 100px; /* Reduced for mobile */
+    padding-bottom: 60px;
+  }
+
+  .apply-title { 
+    font-size: 2.5rem; 
+  }
+
+  .apply-subtitle { 
+    font-size: 1rem; 
+    margin-bottom: 40px;
+  }
+
+  /* Stack inputs vertically */
+  .apply-row { 
+    flex-direction: column; 
+    gap: 24px; 
+  }
+
+  .apply-form {
+    gap: 24px;
+  }
+
+  .position-tag-container { 
+    flex-direction: column; 
+    gap: 5px; 
+    margin-bottom: 30px; 
+  }
+}

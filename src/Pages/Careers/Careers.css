@@ -1,0 +1,13 @@
+.careers-page {
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Custom Job Card styles for smoothness */
+.job-card-shadow {
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+}
+
+/* Animation smoothing for the apply button */
+.careers-page button {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}

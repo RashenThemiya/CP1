@@ -1,0 +1,58 @@
+/* Styles for Company page to match Home h2, main header, and paragraph styles */
+
+.company-page {
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Hero/main header (mirror Home hero h1) */
+.company-hero h1 {
+  font-size: 3rem; /* ~text-5xl */
+  font-weight: 600; /* semi-bold */
+  color: #111827; /* text-gray-900 */
+  line-height: 1.05;
+}
+
+@media (min-width: 768px) {
+  .company-hero h1 {
+    font-size: 3.75rem; /* ~text-6xl */
+  }
+}
+
+.company-hero p {
+  margin-top: 1.25rem;
+  font-size: 1.125rem; /* ~text-lg */
+  color: #4b5563; /* text-gray-600 */
+  line-height: 1.6;
+  max-width: 40rem; /* similar to max-w-2xl */
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* H2 tags across Company page (except founders section) */
+.company-page > section:not(.founders-section) h2 {
+  font-size: 1.875rem; /* ~text-3xl */
+  font-weight: 500; /* medium */
+  color: #242424;
+  margin-bottom: 0.75rem;
+}
+
+@media (min-width: 768px) {
+  .company-page > section:not(.founders-section) h2 {
+    font-size: 2.25rem; /* ~md:text-4xl */
+  }
+}
+
+/* Paragraphs for Company page sections (exclude founders and hero) */
+.company-page > section:not(.founders-section):not(.company-hero) p {
+  font-size: 0.875rem; /* mobile: text-sm */
+  color: #505050;
+  line-height: 1.6;
+}
+
+@media (min-width: 768px) {
+  .company-page > section:not(.founders-section):not(.company-hero) p {
+    font-size: 1rem; /* md:text-base */
+  }
+}
+
+/* Leave founders styling untouched by scoping above; founders-section can keep its dark styles */
